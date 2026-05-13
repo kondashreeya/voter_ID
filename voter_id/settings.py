@@ -24,7 +24,7 @@ TEMPLATES_DIR=BASE_DIR/"templates"
 SECRET_KEY = 'django-insecure-oqq7@gz*va%_2&oxfju7963mb=eh^-qcz@wdwunjzrf@k8zv3-'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
 ALLOWED_HOSTS = ['*']
 
@@ -144,6 +144,8 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
 
-STATIC_URL = 'static/'
-MEDIA_URL="/media/"
-MEDIA_ROOT=BASE_DIR/'media'
+STATIC_URL = '/static/'
+STATIC_ROOT = BASE_DIR / 'staticfiles'
+
+MEDIA_URL = '/media/'
+MEDIA_ROOT = BASE_DIR / 'media'
