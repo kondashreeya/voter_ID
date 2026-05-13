@@ -24,7 +24,7 @@ TEMPLATES_DIR=BASE_DIR/"templates"
 SECRET_KEY = 'django-insecure-oqq7@gz*va%_2&oxfju7963mb=eh^-qcz@wdwunjzrf@k8zv3-'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = False
+DEBUG = True
 
 ALLOWED_HOSTS = ['*']
 
